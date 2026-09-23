@@ -343,6 +343,17 @@ cc_defaults {
                 "src/crypto/curve25519/asm/x25519-asm-x86_64.S",
             ],
         },
+        linux_arm64: {
+            srcs: [
+                "linux-aarch64/crypto/chacha/chacha-armv8.S",
+                "linux-aarch64/crypto/fipsmodule/aesv8-armx64.S",
+                "linux-aarch64/crypto/fipsmodule/armv8-mont.S",
+                "linux-aarch64/crypto/fipsmodule/ghashv8-armx64.S",
+                "linux-aarch64/crypto/fipsmodule/sha1-armv8.S",
+                "linux-aarch64/crypto/fipsmodule/sha256-armv8.S",
+                "linux-aarch64/crypto/fipsmodule/sha512-armv8.S",
+            ],
+        },
     },
 }
 
