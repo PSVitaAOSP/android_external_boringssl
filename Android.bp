@@ -11,13 +11,19 @@ cc_defaults {
     vendor_available: true,
 
     cflags: [
+        "-O3",
         "-fvisibility=hidden",
         "-DBORINGSSL_SHARED_LIBRARY",
         "-DBORINGSSL_IMPLEMENTATION",
-        "-DOPENSSL_SMALL",
         "-D_XOPEN_SOURCE=700",
         "-Wno-unused-parameter",
     ],
+
+    arch: {
+        arm: {
+            instruction_set: "arm",
+        },
+    },
 
     cppflags: [
         "-Wall",
